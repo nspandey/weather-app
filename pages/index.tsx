@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
 // pages/index.tsx
 import { useState } from 'react';
 import { motion } from 'framer-motion';
